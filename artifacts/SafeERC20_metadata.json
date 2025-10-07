@@ -1,0 +1,47 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"details": "Wrappers around ERC20 operations that throw on failure (when the token contract returns false). Tokens that return no value (and instead revert or throw on failure) are also supported, non-reverting calls are assumed to be successful. To use this library you can add a `using SafeERC20 for IERC20;` statement to your contract, which allows you to call the safe operations as `token.safeTransfer(...)`, etc.",
+			"kind": "dev",
+			"methods": {},
+			"title": "SafeERC20",
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"src/KipuBankV2_flattened.sol": "SafeERC20"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"src/KipuBankV2_flattened.sol": {
+			"keccak256": "0xe91beb6b540685e66ab8ea072ee980cc4063c6c5f3278cb2fd1d407b69fc9250",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://aad5cffac21fd83ee1e8386ed0cd231ca66d3f3a10e2064b3e8914dff8c66e19",
+				"dweb:/ipfs/QmZFVnR9FFMdE9VqkGXxjrsW2Hp7s23Y5MfiwwgMZ7acnT"
+			]
+		}
+	},
+	"version": 1
+}
